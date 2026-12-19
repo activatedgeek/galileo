@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 191,
-    "timeDay": 148,
-    "timeWeek": 194,
-    "timeMonth": 177,
+    "timeDay": 205,
+    "timeWeek": 193,
+    "timeMonth": 179,
     "timeYear": 181,
     "dailyMinutesDown": {
       "2026-02-06": 40
@@ -31,9 +31,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 152,
-    "timeDay": 242,
-    "timeWeek": 226,
-    "timeMonth": 216,
+    "timeDay": 201,
+    "timeWeek": 229,
+    "timeMonth": 218,
     "timeYear": 177,
     "dailyMinutesDown": {}
   },
@@ -49,13 +49,11 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 211,
-    "timeDay": 150,
+    "timeDay": 219,
     "timeWeek": 233,
     "timeMonth": 225,
     "timeYear": 210,
-    "dailyMinutesDown": {
-      "2025-12-19": 27
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Films",
@@ -69,9 +67,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 203,
-    "timeDay": 135,
-    "timeWeek": 193,
-    "timeMonth": 201,
+    "timeDay": 326,
+    "timeWeek": 214,
+    "timeMonth": 207,
     "timeYear": 197,
     "dailyMinutesDown": {
       "2026-04-10": 45
